@@ -4,8 +4,9 @@
 CSS
  ├─ SCSS
  │   ├─ assemble    // A assemble and compile
- │   ├─ base        // B tag styling 
- │   ├─ component   // C component styling  
+ │   ├─ base        // B basic tag styling (reset, input, button,...)
+ │   ├─ component   // C component styling (card, accordion, sidebar,...) 
+ │   │
  │   ├─ frankly     // frankly   
  │   ├─ layout      // layout   
  │   ├─ theme       // theme   
