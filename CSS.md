@@ -1,14 +1,18 @@
 # Basic structure
 
-```
+```SCSS
 CSS
  ├─ SCSS
- │   ├─ assemble
- │   ├─ base
- │   └─ component
+ │   ├─ assemble    // A assemble and compile
+ │   ├─ base        // B tag styling 
+ │   ├─ component   // C component styling  
+ │   ├─ frankly     // frankly   
+ │   ├─ layout      // layout   
+ │   ├─ theme       // theme   
+ │   └─ typography  // typography   
  │
- ├─ style.dev.css
- └─ style.prod.css
+ ├─ style-dev.css
+ └─ style-prod.css
 ```
 
 # Frankly 
