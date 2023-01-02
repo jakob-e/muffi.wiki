@@ -1,9 +1,16 @@
+# Basic structure
 
+```
+CSS
+ ├─ SCSS
+ │   ├─ assemble
+ │   ├─ base
+ │   └─ component
+ │
+ ├─ style.dev.css
+ └─ style.prod.css
+```
 
-
-
-# SCSS
-# Structure
 # Frankly 
 
 ***
