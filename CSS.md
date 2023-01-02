@@ -21,18 +21,21 @@ CSS
 ````SCSS
 └─ component 
    └─ card
-       ├─ _card.scss         // component  
-       ├─ _card--news.scss   // variation
-       └─ _index.scss
+       ├─ _card.scss         // component @mixin card { ... } 
+       ├─ _card--news.scss   // variation @mixin card--news { ... }
+       └─ _index.scss        // bundle
+                             // @forward './card';
+                             // @forward './card--news';
 ````
  or
 ````SCSS
 └─ component 
    └─ card
-       ├─ _card.scss   // component  
-       ├─ _news.scss   // variation
-       └─ _index.scss  // @forward './card';
-                       // @forward './news' as card--*;
+       ├─ _card.scss   // component @mixin card { ... } 
+       ├─ _news.scss   // variation @mixin news { ... }
+       └─ _index.scss  // bundle
+                       // @forward './card';
+                       // @forward './news' as card--*; // BEM syntax
 ````
 
 
